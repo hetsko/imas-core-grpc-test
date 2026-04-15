@@ -1,0 +1,14 @@
+.devcontainer
+.vscode
+
+__pycache__/
+.python-version
+.venv
+venv_test
+venv_wsl
+
+build
+
+testdb
+*.nc
+*.so.*
