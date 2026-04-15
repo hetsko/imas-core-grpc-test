@@ -1,0 +1,3 @@
+[submodule "IMAS-Core"]
+	path = IMAS-Core
+	url = https://github.com/hetsko/IMAS-Core
